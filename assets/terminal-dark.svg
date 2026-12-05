@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="234" viewBox="0 0 820 234" role="img" aria-label="Terminal: /who silvah — SiLVaH, level 60 manager and hacker. Automates everything.">
+<style>
+text { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }
+.cmd { fill: #b6ff8a; } .out { fill: #e3e4de; } .ok { fill: #8bff3c; } .dim { fill: #7d7787; font-size: 12px; }
+.caret { fill: #8bff3c; opacity: 0; animation: on 0.01s 6.15s forwards, blink 1s steps(1) 6.15s infinite; }
+@keyframes on { to { opacity: 1; } } @keyframes blink { 50% { opacity: 0; } }
+#c0 rect { width: 0; animation: type0 0.58s steps(13) 0.60s forwards; }@keyframes type0 { to { width: 132px; } }#c1 rect { width: 0; animation: type1 0.01s steps(52) 1.53s forwards; }@keyframes type1 { to { width: 490px; } }#c2 rect { width: 0; animation: type2 1.62s steps(36) 2.04s forwards; }@keyframes type2 { to { width: 343px; } }#c3 rect { width: 0; animation: type3 0.01s steps(36) 4.01s forwards; }@keyframes type3 { to { width: 343px; } }#c4 rect { width: 0; animation: type4 0.77s steps(17) 4.52s forwards; }@keyframes type4 { to { width: 168px; } }#c5 rect { width: 0; animation: type5 0.01s steps(52) 5.64s forwards; }@keyframes type5 { to { width: 490px; } }
+@media (prefers-reduced-motion: reduce) { clipPath rect { animation: none !important; width: 820px !important; } }
+</style>
+<rect x="0.5" y="0.5" width="819" height="233" rx="16" fill="#0b0810" stroke="rgba(139,255,60,0.18)"/>
+<path d="M16 .5h788a16 16 0 0 1 16 16V36H.5V16.5A16 16 0 0 1 16 .5z" fill="#141019"/>
+<circle cx="24" cy="18" r="5" fill="#ff6b5e"/><circle cx="42" cy="18" r="5" fill="#ffb84d"/><circle cx="60" cy="18" r="5" fill="#16be65"/>
+<text x="796" y="22" class="dim" text-anchor="end">~/silvah</text>
+<clipPath id="c0"><rect x="28" y="49" height="26"/></clipPath><text x="30" y="64" class="cmd" clip-path="url(#c0)">&gt; /who silvah</text><clipPath id="c1"><rect x="28" y="75" height="26"/></clipPath><text x="30" y="90" class="out" clip-path="url(#c1)">SiLVaH · lvl 60 manager/hacker &lt;Guild of Automators&gt;</text><clipPath id="c2"><rect x="28" y="101" height="26"/></clipPath><text x="30" y="116" class="cmd" clip-path="url(#c2)">&gt; /cast automate --target everything</text><clipPath id="c3"><rect x="28" y="127" height="26"/></clipPath><text x="30" y="142" class="ok" clip-path="url(#c3)">entra ✓  audits ✓  photos ✓  raids ✓</text><clipPath id="c4"><rect x="28" y="153" height="26"/></clipPath><text x="30" y="168" class="cmd" clip-path="url(#c4)">&gt; /whisper silvah</text><clipPath id="c5"><rect x="28" y="179" height="26"/></clipPath><text x="30" y="194" class="out" clip-path="url(#c5)">LFG — hiring, collabs or identity chaos. Inbox open.</text>
+<rect class="caret" x="30" y="207" width="9" height="17"/>
+</svg>
