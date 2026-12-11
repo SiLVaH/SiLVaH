@@ -14,7 +14,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sheet-dark.png">
-  <img alt="Character sheet. Level 60 Manager / Hacker, Guild of Automators, spec Identity &amp; Automation, open to new quests. 10+ years of audits survived, 30+ processes automated, built an in-house audit check platform and asset manager. Talents: team leadership, Microsoft Entra ID, Conditional Access, Privileged Identity Management, identity lifecycle, process automation, compliance &amp; audits, security testing, photography. Debuff: impatient in queues." src="assets/sheet-light.png" width="100%">
+  <img alt="Character sheet. Level 60 Manager / Hacker, Guild of Automators, spec Identity &amp; Automation. 10+ years of audits survived, 30+ processes automated, built an in-house audit check platform and asset manager. Talents: team leadership, Microsoft Entra ID, Conditional Access, Privileged Identity Management, identity lifecycle, process automation, compliance &amp; audits, security testing, photography. Debuff: impatient in queues." src="assets/sheet-light.png" width="100%">
 </picture>
 
 ### ▸ Raid rules
