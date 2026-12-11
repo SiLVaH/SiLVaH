@@ -30,6 +30,6 @@
 - [x] **Audit check platform** — collects audit evidence and runs the checks automatically, so people review findings instead of gathering them.
 - [x] **Asset manager** — one place that knows what we have and who owns it. Every good audit starts there.
 - [ ] **Entra field notes** — a future blog with the weird and wonderful things I find in Microsoft Entra.
-- [ ] **Portfolio site** — pixel by pixel, light and dark. Opening soon.
+- [x] **[Portfolio site](https://silvah.github.io/)** — pixel by pixel, light and dark. Live at [silvah.github.io](https://silvah.github.io/).
 
 <sub><code>↑ ↑ ↓ ↓ ← → ← → B A</code> · hand-built, pixel by pixel</sub>
