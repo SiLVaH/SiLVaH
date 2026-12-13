@@ -19,17 +19,22 @@
 
 ### ▸ Raid rules
 
-| Rule | Why |
-|:--|:--|
-| **01 · Automate the second time.** | Do it once by hand to understand it. The second time, it becomes a script. |
-| **02 · Least privilege, most fun.** | Security that people actually like using is security that actually works. |
-| **03 · Review findings, don’t collect them.** | Gathering evidence is a job for machines. People should spend their time on what the findings mean. |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rules-dark.png">
+  <img alt="Raid rules. 01 · Automate the second time: do it once by hand to understand it, the second time it becomes a script. 02 · Least privilege, most fun: security that people actually like using is security that actually works. 03 · Review findings, don’t collect them: gathering evidence is a job for machines, people should spend their time on what the findings mean." src="assets/rules-light.png" width="100%">
+</picture>
 
 ### ▸ Quest log
 
-- [x] **Audit check platform** — collects audit evidence and runs the checks automatically, so people review findings instead of gathering them.
-- [x] **Asset manager** — one place that knows what we have and who owns it. Every good audit starts there.
-- [ ] **Entra field notes** — a future blog with the weird and wonderful things I find in Microsoft Entra.
-- [x] **[Portfolio site](https://silvah.github.io/)** — pixel by pixel, light and dark. Live at [silvah.github.io](https://silvah.github.io/).
+<a href="https://silvah.github.io/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/quests-dark.png">
+  <img alt="Quest log, 3 of 4 complete. Audit check platform: collects audit evidence and runs the checks automatically, so people review findings instead of gathering them. Asset manager: one place that knows what we have and who owns it. Portfolio site: pixel by pixel, light and dark, English and Dutch, live at silvah.github.io. Accepted, not started yet: Entra field notes, a future blog about Microsoft Entra." src="assets/quests-light.png" width="100%">
+</picture>
+</a>
 
-<sub><code>↑ ↑ ↓ ↓ ← → ← → B A</code> · hand-built, pixel by pixel</sub>
+<p align="center">
+  <a href="https://silvah.github.io/"><b>silvah.github.io</b></a> · <a href="https://silvah.github.io/nl/">Nederlands</a>
+</p>
+
+<p align="center"><sub><code>↑ ↑ ↓ ↓ ← → ← → B A</code> · hand-built, pixel by pixel</sub></p>
